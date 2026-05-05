@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحة المنتج - أرجوحة الاسترخاء</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 class="product-title">أرجوحة الاسترخاء</h1>
+
+        <div class="image-section">
+            <img src="product-image.jpg" alt="أرجوحة" class="main-img">
+        </div>
+
+        <div class="price-section">
+            <span class="current-price">2600 د.ج</span>
+            <span class="old-price">3400 د.ج</span>
+        </div>
+
+        <div class="options">
+            <p>اللون</p>
+            <label class="radio-container">
+                أزرق داكن
+                <input type="radio" name="color" checked>
+                <span class="checkmark" style="background-color: #702a5e;"></span>
+            </label>
+            <label class="radio-container">
+                أزرق سماوي
+                <input type="radio" name="color">
+                <span class="checkmark" style="background-color: #fff; border: 1px solid #ccc;"></span>
+            </label>
+        </div>
+
+        <div class="order-form">
+            <h3>معلومات الزبون</h3>
+            <input type="text" placeholder="الاسم الكامل">
+            <input type="tel" placeholder="رقم الهاتف">
+            <input type="text" placeholder="الولاية">
+            
+            <div class="quantity-selector">
+                <button>-</button>
+                <input type="number" value="1">
+                <button>+</button>
+            </div>
+
+            <button class="buy-now">اضغط هنا للطلب</button>
+        </div>
+
+        <div class="promo-text">
+            <h2>ما تراطيش</h2>
+        </div>
+    </div>
+
+</body>
+</html>
